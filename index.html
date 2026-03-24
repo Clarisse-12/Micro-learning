@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ============================================
+         META INFORMATION
+         ============================================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Viewport meta ensures responsive design on mobile devices -->
+    <meta name="description" content="Kuza Elimu Digital Skills Hub - Digital learning for teenage mothers and rural youth in Rwanda">
+    
+    <title>Kuza Elimu | Digital Skills Hub</title>
+    
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ============================================
+         NAVIGATION BAR
+         Links to all pages: Home, Quiz, Results, Support
+         ============================================ -->
+    <nav>
+        <div class="container">
+            <!-- Logo Section -->
+            <div class="logo">
+                🌱 <span>Kuza Elimu</span>
+            </div>
+            
+            <!-- Navigation Links -->
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="results.html">Results</a></li>
+                <li><a href="support.html">Support</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         MAIN CONTENT AREA
+         ============================================ -->
+    <main>
+        <div class="container">
+            <!-- Header Section with Title and Description -->
+            <div class="text-center" style="margin-bottom: 3rem;">
+                <h1>🎓 Kuza Elimu Digital Skills Hub</h1>
+                <p style="font-size: 1.1rem; color: var(--text-light); margin-top: 1rem;">
+                    Flexible digital skills training for teenage mothers and rural youth in Rwanda.
+                </p>
+                <div class="offline-badge" style="justify-content: center; margin-top: 1rem;">
+                    📱 Access offline • Learn anywhere, anytime
+                </div>
+            </div>
+
+            <!-- Search Bar Section -->
+            <div style="max-width: 600px; margin: 0 auto 2rem;">
+                <div class="search-container">
+                    <!-- Search input field for finding courses -->
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="🔍 Search courses... (e.g., 'smartphone', 'marketing')"
+                        aria-label="Search courses"
+                    >
+                    <!-- Search button -->
+                    <button class="btn" onclick="searchCourses()">Search</button>
+                </div>
+                <!-- Help text for search functionality -->
+                <p style="text-align: center; font-size: 0.9rem; color: var(--text-light);">
+                    Start typing to find a course that interests you
+                </p>
+            </div>
+
+            <!-- Courses Section Header -->
+            <h2 style="text-align: center; margin: 3rem 0 2rem;">
+                📚 Available Courses
+            </h2>
+            <p style="text-align: center; color: var(--text-light); margin-bottom: 2rem;">
+                Choose a course below and start learning today. All content is available offline.
+            </p>
+
+            <!-- Grid of Course Cards -->
+            <div class="courses-grid">
+                
+                <!-- Course 1: Basic Smartphone Skills -->
+                <div class="course-card">
+                    <!-- Header with gradient background and icon -->
+                    <div class="course-header">
+                        <div class="course-icon">📱</div>
+                        <div class="course-title">Basic Smartphone Skills</div>
+                    </div>
+                    <!-- Course details -->
+                    <div class="course-info">
+                        <p class="course-description">
+                            Learn how to use your smartphone safely and effectively. 
+                            Master basic apps and navigation.
+                        </p>
+                        <!-- Offline access indicator -->
+                        <div class="offline-badge" style="margin-bottom: 1rem;">
+                            📥 Can be accessed offline
+                        </div>
+                        <!-- Course buttons -->
+                        <div class="course-footer">
+                            <button class="btn" onclick="alert('Course content loaded offline!')">
+                                Start Learning
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 2: English for Beginners -->
+                <div class="course-card">
+                    <!-- Header with gradient background and icon -->
+                    <div class="course-header">
+                        <div class="course-icon">🇬🇧</div>
+                        <div class="course-title">English for Beginners</div>
+                    </div>
+                    <!-- Course details -->
+                    <div class="course-info">
+                        <p class="course-description">
+                            Build confidence in English communication. 
+                            Perfect for workplace and daily interactions.
+                        </p>
+                        <!-- Offline access indicator -->
+                        <div class="offline-badge" style="margin-bottom: 1rem;">
+                            📥 Can be accessed offline
+                        </div>
+                        <!-- Course buttons -->
+                        <div class="course-footer">
+                            <button class="btn" onclick="alert('Course content loaded offline!')">
+                                Start Learning
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 3: Computer Basics -->
+                <div class="course-card">
+                    <!-- Header with gradient background and icon -->
+                    <div class="course-header">
+                        <div class="course-icon">💻</div>
+                        <div class="course-title">Computer Basics</div>
+                    </div>
+                    <!-- Course details -->
+                    <div class="course-info">
+                        <p class="course-description">
+                            Introduction to computers, typing, and basic software. 
+                            Essential skills for the digital world.
+                        </p>
+                        <!-- Offline access indicator -->
+                        <div class="offline-badge" style="margin-bottom: 1rem;">
+                            📥 Can be accessed offline
+                        </div>
+                        <!-- Course buttons -->
+                        <div class="course-footer">
+                            <button class="btn" onclick="alert('Course content loaded offline!')">
+                                Start Learning
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 4: Digital Marketing -->
+                <div class="course-card">
+                    <!-- Header with gradient background and icon -->
+                    <div class="course-header">
+                        <div class="course-icon">📊</div>
+                        <div class="course-title">Digital Marketing</div>
+                    </div>
+                    <!-- Course details -->
+                    <div class="course-info">
+                        <p class="course-description">
+                            Learn to market yourself or a business online. 
+                            Create opportunities for earning income.
+                        </p>
+                        <!-- Offline access indicator -->
+                        <div class="offline-badge" style="margin-bottom: 1rem;">
+                            📥 Can be accessed offline
+                        </div>
+                        <!-- Course buttons -->
+                        <div class="course-footer">
+                            <button class="btn" onclick="alert('Course content loaded offline!')">
+                                Start Learning
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+
+            <!-- Information Section -->
+            <div style="background-color: var(--primary-light); padding: 2rem; border-radius: 8px; margin-top: 3rem; text-align: center;">
+                <h3 style="color: var(--primary-dark); margin-bottom: 1rem;">
+                    💡 Why Kuza Elimu?
+                </h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+                    <!-- Feature 1 -->
+                    <div>
+                        <strong>🚀 Flexible Learning</strong>
+                        <p>Learn at your own pace, on your own schedule</p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div>
+                        <strong>📱 Mobile-Friendly</strong>
+                        <p>Access on smartphones with limited data</p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div>
+                        <strong>🏅 Verified Certificates</strong>
+                        <p>Earn credentials trusted by employers</p>
+                    </div>
+                    <!-- Feature 4 -->
+                    <div>
+                        <strong>👥 Local Support</strong>
+                        <p>Get help from your local facilitator</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer>
+        <p><strong>Kuza Elimu Digital Skills Hub</strong></p>
+        <p>Empowering teenage mothers and rural youth in Rwanda with digital skills</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">
+            Contact your local facilitator for support • © 2024 Kuza Elimu
+        </p>
+    </footer>
+
+    <!-- Link to external JavaScript file for interactivity -->
+    <script src="script.js"></script>
+</body>
+</html>

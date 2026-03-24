@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ============================================
+         META INFORMATION
+         ============================================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Viewport meta ensures responsive design on mobile devices -->
+    <meta name="description" content="Kuza Elimu Support - Get help from your local facilitator">
+    
+    <title>Support | Kuza Elimu</title>
+    
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ============================================
+         NAVIGATION BAR
+         Links to all pages: Home, Quiz, Results, Support
+         ============================================ -->
+    <nav>
+        <div class="container">
+            <!-- Logo Section -->
+            <div class="logo">
+                🌱 <span>Kuza Elimu</span>
+            </div>
+            
+            <!-- Navigation Links -->
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="results.html">Results</a></li>
+                <li><a href="support.html" class="active">Support</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         MAIN CONTENT AREA
+         ============================================ -->
+    <main>
+        <div class="container">
+            <!-- Page Header -->
+            <div class="text-center" style="margin-bottom: 2rem;">
+                <h1>💬 Support & Help</h1>
+                <p style="font-size: 1.1rem; color: var(--text-light); margin-top: 0.5rem;">
+                    Get help from your local facilitator
+                </p>
+                <p style="color: var(--primary-color); font-weight: 600; margin-top: 1rem;">
+                    We're here to support your learning journey
+                </p>
+            </div>
+
+            <!-- ============================================
+                 SUPPORT OPTIONS SECTION
+                 ============================================ -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-bottom: 3rem;">
+                
+                <!-- Support Option 1: Contact Facilitator -->
+                <div class="card">
+                    <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">👥</div>
+                    <h3 style="margin-top: 0;">Contact Your Local Facilitator</h3>
+                    <p>
+                        Reach out to your local facilitator for personalized help with your learning.
+                    </p>
+                    <div class="offline-badge">
+                        📍 In-person support available
+                    </div>
+                </div>
+
+                <!-- Support Option 2: FAQs -->
+                <div class="card">
+                    <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">❓</div>
+                    <h3 style="margin-top: 0;">Frequently Asked Questions</h3>
+                    <p>
+                        Find answers to common questions about the platform and courses.
+                    </p>
+                    <button class="btn btn-small" onclick="scrollToElement('faqSection')">
+                        View FAQs
+                    </button>
+                </div>
+
+                <!-- Support Option 3: Course Help -->
+                <div class="card">
+                    <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">📚</div>
+                    <h3 style="margin-top: 0;">Course Guidance</h3>
+                    <p>
+                        Need help understanding course content or next steps in your learning?
+                    </p>
+                    <button class="btn btn-small" onclick="scrollToElement('contactForm')">
+                        Ask a Question
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- ============================================
+                 CONTACT FORM SECTION
+                 ============================================ -->
+            <div id="contactFormContainer" style="margin-bottom: 3rem;">
+                <h2>📝 Send a Message</h2>
+                <p style="color: var(--text-light); margin-bottom: 1.5rem;">
+                    Fill out the form below to send a message to your local facilitator. 
+                    They will respond as soon as possible.
+                </p>
+
+                <!-- Contact Form -->
+                <form id="contactForm" class="card">
+                    <!-- Name Field -->
+                    <div class="form-group">
+                        <label for="name">
+                            <strong>Your Full Name *</strong>
+                        </label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            placeholder="Enter your full name"
+                            required
+                            aria-label="Your full name"
+                        >
+                        <!-- Help text -->
+                        <small style="color: var(--text-light); display: block; margin-top: 0.25rem;">
+                            Please use your real name so the facilitator can identify you
+                        </small>
+                    </div>
+
+                    <!-- Message Field -->
+                    <div class="form-group">
+                        <label for="message">
+                            <strong>Your Message *</strong>
+                        </label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            placeholder="Describe your question or concern... (e.g., 'I'm having trouble with the quiz' or 'I need help downloading the course materials')"
+                            required
+                            aria-label="Your message"
+                        ></textarea>
+                        <!-- Help text -->
+                        <small style="color: var(--text-light); display: block; margin-top: 0.25rem;">
+                            Be specific so your facilitator can better help you
+                        </small>
+                    </div>
+
+                    <!-- Information Box -->
+                    <div style="background-color: var(--primary-light); padding: 1rem; border-radius: 5px; margin-bottom: 1.5rem;">
+                        <strong style="color: var(--primary-dark);">💡 Tip:</strong>
+                        <p style="margin: 0.5rem 0 0; font-size: 0.95rem;">
+                            For urgent issues, visit your local facilitator center in person or use offline messaging if available.
+                        </p>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn btn-block">
+                        ✉️ Send Message
+                    </button>
+                </form>
+            </div>
+
+            <!-- ============================================
+                 LOCAL FACILITATOR INFO SECTION
+                 ============================================ -->
+            <div style="background-color: var(--bg-white); padding: 2rem; border-radius: 8px; margin-bottom: 3rem; box-shadow: var(--shadow);">
+                <h2 style="margin-top: 0;">🏢 Your Local Facilitator</h2>
+                <p style="color: var(--text-light); margin-bottom: 1.5rem;">
+                    Contact your local facilitator for in-person support and guidance.
+                </p>
+
+                <!-- Facilitator Info Card -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                    
+                    <!-- Facilitator Card -->
+                    <div class="card" style="margin-bottom: 0;">
+                        <h3 style="margin-top: 0;">📍 Local Learning Center</h3>
+                        
+                        <div style="margin-bottom: 1rem;">
+                            <strong>Facilitator Name:</strong>
+                            <p style="margin: 0;">Jean Habimana</p>
+                        </div>
+
+                        <div style="margin-bottom: 1rem;">
+                            <strong>📍 Location:</strong>
+                            <p style="margin: 0;">Kigali Community Center<br>
+                            District of Rwanda</p>
+                        </div>
+
+                        <div style="margin-bottom: 1rem;">
+                            <strong>📞 Phone:</strong>
+                            <p style="margin: 0;">+250 78X XXX XXX</p>
+                        </div>
+
+                        <div style="margin-bottom: 0;">
+                            <strong>⏰ Available:</strong>
+                            <p style="margin: 0;">Monday - Friday: 9AM - 5PM<br>
+                            Saturday: 10AM - 2PM</p>
+                        </div>
+                    </div>
+
+                    <!-- Office Hours Info -->
+                    <div class="card" style="margin-bottom: 0;">
+                        <h3 style="margin-top: 0;">📅 Office Hours</h3>
+                        
+                        <div style="background-color: var(--primary-light); padding: 1rem; border-radius: 5px; margin-bottom: 1rem;">
+                            <p style="margin: 0; font-weight: 600; color: var(--primary-dark);">
+                                Walk-Ins: Anytime during office hours
+                            </p>
+                        </div>
+
+                        <strong>How to Reach:</strong>
+                        <ul style="margin: 0.5rem 0; padding-left: 1.5rem;">
+                            <li>Visit in-person during office hours</li>
+                            <li>Call or text for questions</li>
+                            <li>Submit message via this form</li>
+                        </ul>
+
+                        <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--bg-light);">
+                            <p style="margin: 0; font-size: 0.9rem; color: var(--text-light);">
+                                <strong>Note:</strong> Response times vary. In-person visits are fastest.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ============================================
+                 FAQ SECTION
+                 ============================================ -->
+            <div id="faqSection" style="margin-bottom: 3rem;">
+                <h2>❓ Frequently Asked Questions</h2>
+                <p style="color: var(--text-light); margin-bottom: 1.5rem;">
+                    Common questions about using Kuza Elimu
+                </p>
+
+                <!-- FAQ Item 1 -->
+                <div class="card">
+                    <h3 style="margin-top: 0; margin-bottom: 0.5rem;">
+                        Q: How do I download courses for offline access?
+                    </h3>
+                    <p style="margin-bottom: 0; color: var(--text-dark);">
+                        <strong>A:</strong> You can download course materials from the home page when connected to WiFi. 
+                        Look for the "Download" button on each course card. All materials will be saved on your phone 
+                        and accessible offline.
+                    </p>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="card">
+                    <h3 style="margin-top: 0; margin-bottom: 0.5rem;">
+                        Q: What do I need to pass a module?
+                    </h3>
+                    <p style="margin-bottom: 0; color: var(--text-dark);">
+                        <strong>A:</strong> You need to score 70% or higher on the quiz to pass a module and earn a badge. 
+                        You can take the quiz multiple times until you pass. After passing, your badge will appear in your 
+                        Results section.
+                    </p>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="card">
+                    <h3 style="margin-top: 0; margin-bottom: 0.5rem;">
+                        Q: Can I use my certificate for job applications?
+                    </h3>
+                    <p style="margin-bottom: 0; color: var(--text-dark);">
+                        <strong>A:</strong> Yes! Your Kuza Elimu certificate is verified and recognized by employers. 
+                        Use your certificate ID to prove your credentials. Employers can scan the QR code to verify your 
+                        achievements instantly.
+                    </p>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="card">
+                    <h3 style="margin-top: 0; margin-bottom: 0.5rem;">
+                        Q: What if I'm stuck on a topic?
+                    </h3>
+                    <p style="margin-bottom: 0; color: var(--text-dark);">
+                        <strong>A:</strong> Contact your local facilitator! They are trained to help you understand difficult topics. 
+                        You can visit in-person, call, or send a message through this form to ask questions.
+                    </p>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="card">
+                    <h3 style="margin-top: 0; margin-bottom: 0.5rem;">
+                        Q: How long do the courses take?
+                    </h3>
+                    <p style="margin-bottom: 0; color: var(--text-dark);">
+                        <strong>A:</strong> Each course takes 4-8 weeks depending on how quickly you learn and how much time you spend. 
+                        You can learn at your own pace and take breaks whenever needed.
+                    </p>
+                </div>
+
+                <!-- FAQ Item 6 -->
+                <div class="card">
+                    <h3 style="margin-top: 0; margin-bottom: 0.5rem;">
+                        Q: Is there a cost to join?
+                    </h3>
+                    <p style="margin-bottom: 0; color: var(--text-dark);">
+                        <strong>A:</strong> Kuza Elimu is free for all learners. Your local facilitator can provide more information 
+                        about the program and how to get started.
+                    </p>
+                </div>
+            </div>
+
+            <!-- ============================================
+                 RESOURCES SECTION
+                 ============================================ -->
+            <div style="background-color: var(--primary-light); padding: 2rem; border-radius: 8px; text-align: center;">
+                <h2 style="color: var(--primary-dark); margin-top: 0;">📚 Additional Resources</h2>
+                <p style="margin-bottom: 1.5rem;">
+                    Need more help? Here are some ways to get support:
+                </p>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                    <div>
+                        <strong>📖 Knowledge Base</strong>
+                        <p>Browse our help articles and guides</p>
+                    </div>
+                    <div>
+                        <strong>👥 Community Forum</strong>
+                        <p>Connect with other learners</p>
+                    </div>
+                    <div>
+                        <strong>📞 Helpline</strong>
+                        <p>Call during office hours</p>
+                    </div>
+                </div>
+
+                <a href="index.html" class="btn" style="margin-top: 1rem;">← Back to Home</a>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer>
+        <p><strong>Kuza Elimu Digital Skills Hub</strong></p>
+        <p>Empowering teenage mothers and rural youth in Rwanda with digital skills</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">
+            Contact your local facilitator for support • © 2024 Kuza Elimu
+        </p>
+    </footer>
+
+    <!-- Link to external JavaScript file for interactivity -->
+    <script src="script.js"></script>
+</body>
+</html>

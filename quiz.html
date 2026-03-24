@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ============================================
+         META INFORMATION
+         ============================================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Viewport meta ensures responsive design on mobile devices -->
+    <meta name="description" content="Kuza Elimu Assessment - Test your digital skills knowledge">
+    
+    <title>Assessment & Quiz | Kuza Elimu</title>
+    
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ============================================
+         NAVIGATION BAR
+         Links to all pages: Home, Quiz, Results, Support
+         ============================================ -->
+    <nav>
+        <div class="container">
+            <!-- Logo Section -->
+            <div class="logo">
+                🌱 <span>Kuza Elimu</span>
+            </div>
+            
+            <!-- Navigation Links -->
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="quiz.html" class="active">Quiz</a></li>
+                <li><a href="results.html">Results</a></li>
+                <li><a href="support.html">Support</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ============================================
+         MAIN CONTENT AREA
+         ============================================ -->
+    <main>
+        <div class="container">
+            <!-- Page Header -->
+            <div class="text-center" style="margin-bottom: 2rem;">
+                <h1>📝 Assessment & Quiz</h1>
+                <p style="font-size: 1.1rem; color: var(--text-light); margin-top: 0.5rem;">
+                    Test your knowledge on digital skills
+                </p>
+                <p style="color: var(--warning-color); font-weight: 600; margin-top: 1rem;">
+                    You need 70% to pass this module
+                </p>
+            </div>
+
+            <!-- Quiz Form Container -->
+            <div class="quiz-section">
+                <form id="quizForm">
+                    <!-- Instructions -->
+                    <div style="background-color: var(--primary-light); padding: 1rem; border-radius: 5px; margin-bottom: 2rem;">
+                        <strong>📋 Instructions:</strong>
+                        <p style="margin: 0.5rem 0 0;">
+                            Select one answer per question. Answer all questions before submitting.
+                        </p>
+                    </div>
+
+                    <!-- ============================================
+                         QUESTION 1: Basic Smartphone Skills
+                         ============================================ -->
+                    <div class="question-block">
+                        <div class="question-text">
+                            1. What is the first step to use a smartphone safely?
+                        </div>
+                        
+                        <!-- Option A -->
+                        <label class="option">
+                            <input type="radio" name="question1" value="a" required>
+                            <label>Create a strong password and lock your device</label>
+                        </label>
+                        
+                        <!-- Option B -->
+                        <label class="option">
+                            <input type="radio" name="question1" value="b">
+                            <label>Download as many apps as possible</label>
+                        </label>
+                        
+                        <!-- Option C -->
+                        <label class="option">
+                            <input type="radio" name="question1" value="c">
+                            <label>Share your password with friends</label>
+                        </label>
+                        
+                        <!-- Option D -->
+                        <label class="option">
+                            <input type="radio" name="question1" value="d">
+                            <label>Connect to any public WiFi network</label>
+                        </label>
+                    </div>
+
+                    <!-- ============================================
+                         QUESTION 2: Internet & Data
+                         ============================================ -->
+                    <div class="question-block">
+                        <div class="question-text">
+                            2. How can you save mobile data when downloading course materials?
+                        </div>
+                        
+                        <!-- Option A -->
+                        <label class="option">
+                            <input type="radio" name="question2" value="a">
+                            <label>Download everything at maximum quality</label>
+                        </label>
+                        
+                        <!-- Option B -->
+                        <label class="option">
+                            <input type="radio" name="question2" value="b" required>
+                            <label>Download content on WiFi and reduce image quality when needed</label>
+                        </label>
+                        
+                        <!-- Option C -->
+                        <label class="option">
+                            <input type="radio" name="question2" value="c">
+                            <label>Never download anything offline</label>
+                        </label>
+                        
+                        <!-- Option D -->
+                        <label class="option">
+                            <input type="radio" name="question2" value="d">
+                            <label>Always use mobile data instead of WiFi</label>
+                        </label>
+                    </div>
+
+                    <!-- ============================================
+                         QUESTION 3: Digital Marketing Basic
+                         ============================================ -->
+                    <div class="question-block">
+                        <div class="question-text">
+                            3. What is a primary benefit of digital marketing for small businesses?
+                        </div>
+                        
+                        <!-- Option A -->
+                        <label class="option">
+                            <input type="radio" name="question3" value="a">
+                            <label>It is always free to use</label>
+                        </label>
+                        
+                        <!-- Option B -->
+                        <label class="option">
+                            <input type="radio" name="question3" value="b">
+                            <label>It requires expensive equipment</label>
+                        </label>
+                        
+                        <!-- Option C -->
+                        <label class="option">
+                            <input type="radio" name="question3" value="c" required>
+                            <label>You can reach customers anywhere with low cost and measure results</label>
+                        </label>
+                        
+                        <!-- Option D -->
+                        <label class="option">
+                            <input type="radio" name="question3" value="d">
+                            <label>You cannot track customer interest</label>
+                        </label>
+                    </div>
+
+                    <!-- ============================================
+                         QUESTION 4: Online Safety
+                         ============================================ -->
+                    <div class="question-block">
+                        <div class="question-text">
+                            4. Why is it important to verify information before sharing it online?
+                        </div>
+                        
+                        <!-- Option A -->
+                        <label class="option">
+                            <input type="radio" name="question4" value="a">
+                            <label>To make harmful rumors spread faster</label>
+                        </label>
+                        
+                        <!-- Option B -->
+                        <label class="option">
+                            <input type="radio" name="question4" value="b">
+                            <label>All information online is always true</label>
+                        </label>
+                        
+                        <!-- Option C -->
+                        <label class="option">
+                            <input type="radio" name="question4" value="c">
+                            <label>It saves time and data</label>
+                        </label>
+                        
+                        <!-- Option D -->
+                        <label class="option">
+                            <input type="radio" name="question4" value="d" required>
+                            <label>To avoid spreading false information and protecting yourself from scams</label>
+                        </label>
+                    </div>
+
+                    <!-- ============================================
+                         QUESTION 5: Professional Online Presence
+                         ============================================ -->
+                    <div class="question-block">
+                        <div class="question-text">
+                            5. When creating an online profile for job opportunities, what should you do?
+                        </div>
+                        
+                        <!-- Option A -->
+                        <label class="option">
+                            <input type="radio" name="question5" value="a" required>
+                            <label>Use a professional photo, clear language, and honest information about your skills</label>
+                        </label>
+                        
+                        <!-- Option B -->
+                        <label class="option">
+                            <input type="radio" name="question5" value="b">
+                            <label>Post funny or inappropriate photos to stand out</label>
+                        </label>
+                        
+                        <!-- Option C -->
+                        <label class="option">
+                            <input type="radio" name="question5" value="c">
+                            <label>Share personal contact details with everyone</label>
+                        </label>
+                        
+                        <!-- Option D -->
+                        <label class="option">
+                            <input type="radio" name="question5" value="d">
+                            <label>Lie about your experience and qualifications</label>
+                        </label>
+                    </div>
+
+                    <!-- Submit and Navigation Buttons -->
+                    <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <!-- Submit Button -->
+                        <button type="button" class="btn btn-block" onclick="submitQuiz()">
+                            ✓ Submit Quiz
+                        </button>
+                        
+                        <!-- Back to Home Button -->
+                        <a href="index.html" class="btn btn-secondary" style="flex: 1; text-align: center; text-decoration: none;">
+                            ← Back to Home
+                        </a>
+                    </div>
+
+                    <!-- Quiz Information -->
+                    <div style="background-color: var(--bg-light); padding: 1rem; border-radius: 5px; margin-top: 2rem; text-align: center;">
+                        <strong>ℹ️ About this Quiz:</strong>
+                        <p style="margin: 0.5rem 0 0;">
+                            5 questions • All questions must be answered • Pass with 70% or higher
+                        </p>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer>
+        <p><strong>Kuza Elimu Digital Skills Hub</strong></p>
+        <p>Empowering teenage mothers and rural youth in Rwanda with digital skills</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">
+            Contact your local facilitator for support • © 2024 Kuza Elimu
+        </p>
+    </footer>
+
+    <!-- Link to external JavaScript file for interactivity -->
+    <script src="script.js"></script>
+</body>
+</html>
